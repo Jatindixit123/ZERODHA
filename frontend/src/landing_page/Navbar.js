@@ -35,7 +35,7 @@ function Navbar() {
 
               <li className="nav-item">
                 <Link className="nav-link" to="/signup">
-                  Signup
+                  SignUp
                 </Link>
               </li>
 
